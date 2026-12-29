@@ -117,4 +117,5 @@
 {"issue": "2026346", "window": "450", "kh": 2, "kt": 4, "ko": 3, "predicted_at": "2026-12-26 03:29", "draw": "824", "hit": true, "filled_at": "2026-12-27 02:30"}
 {"issue": "2026347", "window": "450", "kh": 5, "kt": 5, "ko": 6, "predicted_at": "2026-12-27 02:30", "draw": "333", "hit": true, "filled_at": "2026-12-28 02:37"}
 {"issue": "2026348", "window": "450", "kh": 3, "kt": 4, "ko": 9, "predicted_at": "2026-12-28 02:37", "draw": "391", "hit": false, "filled_at": "2026-12-29 07:33"}
-{"issue": "2026349", "window": "450", "kh": 6, "kt": 2, "ko": 2, "predicted_at": "2026-12-29 07:33"}
+{"issue": "2026349", "window": "450", "kh": 6, "kt": 2, "ko": 2, "predicted_at": "2026-12-29 07:33", "draw": "902", "hit": false, "filled_at": "2026-12-30 04:59"}
+{"issue": "2026350", "window": "450", "kh": 9, "kt": 7, "ko": 2, "predicted_at": "2026-12-30 04:59"}
