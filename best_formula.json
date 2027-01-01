@@ -1,9 +1,9 @@
 {
   "pool_size": 276120,
   "data_info": {
-    "n_issues": 8859,
+    "n_issues": 8860,
     "first": "2002001",
-    "last": "2026351"
+    "last": "2027001"
   },
   "windows": {
     "450": {

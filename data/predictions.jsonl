@@ -121,3 +121,4 @@
 {"issue": "2026350", "window": "450", "kh": 9, "kt": 7, "ko": 2, "predicted_at": "2026-12-30 04:59", "draw": "093", "hit": true, "filled_at": "2026-12-31 07:49"}
 {"issue": "2026351", "window": "450", "kh": 4, "kt": 6, "ko": 1, "predicted_at": "2026-12-31 07:49", "draw": "032", "hit": true, "filled_at": "2027-01-01 04:44"}
 {"issue": "2026352", "window": "450", "kh": 9, "kt": 1, "ko": 2, "predicted_at": "2027-01-01 04:44"}
+{"issue": "2027002", "window": "450", "kh": 0, "kt": 1, "ko": 5, "predicted_at": "2027-01-02 05:04"}
